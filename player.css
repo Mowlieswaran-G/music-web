@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    backdrop-filter: blur(20px);
+}
+
+.player {
+    width: 340px;
+    padding: 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.05);
+    box-shadow: 0 0 40px rgba(184,107,255,0.4);
+    color: white;
+    text-align: center;
+}
+
+
+.album img {
+    width: 220px;
+    border-radius: 100%;
+    box-shadow: 0 0 25px #b86bff;
+    animation: rotate 12s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+
+h2 {
+    margin-top: 15px;
+}
+
+p {
+    font-size: 14px;
+    color: #bbb;
+}
+
+
+.progress-box {
+    width: 50%;
+    height: 6px;
+    background: #333;
+    border-radius: 5px;
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+.progress {
+    height: 100%;
+    width: 0%;
+    background: #b86bff;
+    border-radius: 5px;
+}
+
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #aaa;
+}
+
+
+.controls {
+    margin: 20px 0;
+}
+
+.controls button {
+    background: none;
+    border: none;
+    color: #b86bff;
+    font-size: 28px;
+    margin: 0 15px;
+    cursor: pointer;
+}
+
+.play {
+    font-size: 40px;
+}
+
+
+#volume {
+    width: 100%;
+}
+
+
+.playlist {
+    list-style: none;
+    margin-top: 15px;
+}
+
+.playlist li {
+    padding: 8px;
+    border-bottom: 1px solid #333;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.playlist li:hover {
+    color: #b86bff;
+    transform: translateX(5px);
+}
